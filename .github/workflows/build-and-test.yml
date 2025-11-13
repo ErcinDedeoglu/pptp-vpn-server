@@ -31,18 +31,6 @@ jobs:
         cache-from: type=gha
         cache-to: type=gha,mode=max
         
-    - name: Inspect Docker image
-      run: |
-        docker images ${{ env.IMAGE_NAME }}:test
-        docker history ${{ env.IMAGE_NAME }}:test
-        
-    - name: Check image vulnerabilities (informational)
-      continue-on-error: true
-      run: |
-        docker run --rm -v /var/run/docker.sock:/var/run/docker.sock \
-          aquasec/trivy:latest image --severity HIGH,CRITICAL \
-          ${{ env.IMAGE_NAME }}:test
-
     - name: Run automated tests
       run: |
         chmod +x test.sh
