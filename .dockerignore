@@ -1,0 +1,46 @@
+# Git
+.git
+.gitignore
+.gitattributes
+
+# CI/CD
+.github
+
+# Documentation
+*.md
+README.md
+LICENSE
+CHANGELOG.md
+
+# Tests
+tests/
+*.test
+*.spec
+
+# Development
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# OS specific
+.DS_Store
+Thumbs.db
+.directory
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Secrets (example files are OK)
+chap-secrets
+secrets/
+*.key
+*.pem
+!*.example

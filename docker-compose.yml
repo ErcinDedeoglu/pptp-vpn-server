@@ -1,0 +1,40 @@
+version: '3.8'
+
+services:
+  vpn-server:
+    build: .
+    image: pptp-vpn-server:latest
+    container_name: pptp-vpn-server
+    privileged: true
+    restart: unless-stopped
+    network_mode: host
+    volumes:
+      # Mount your chap-secrets file here
+      # Format: username * password *
+      - ./chap-secrets:/etc/ppp/chap-secrets:ro
+    environment:
+      # Set timezone (optional)
+      - TZ=UTC
+    labels:
+      - "com.example.description=PPTP VPN Server (Legacy Protocol)"
+      - "com.example.vendor=Ercin Dedeoglu"
+
+# Example for testing with predefined network
+# Uncomment to use bridge network instead of host network
+# Note: host network is recommended for VPN servers
+
+# services:
+#   vpn-server:
+#     build: .
+#     container_name: pptp-vpn-server
+#     privileged: true
+#     restart: unless-stopped
+#     ports:
+#       - "1723:1723"
+#     volumes:
+#       - ./chap-secrets:/etc/ppp/chap-secrets:ro
+#     cap_add:
+#       - NET_ADMIN
+#       - SYS_MODULE
+#     devices:
+#       - /dev/ppp:/dev/ppp

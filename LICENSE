@@ -1,0 +1,322 @@
+PROPRIETARY LICENSE - NON-COMMERCIAL WITH MANDATORY ATTRIBUTION
+
+Copyright (c) 2025 Ercin Dedeoglu
+Email: e.dedeoglu@gmail.com
+GitHub: https://github.com/ErcinDedeoglu
+LinkedIn: https://www.linkedin.com/in/ercindedeoglu
+Repository: https://github.com/ErcinDedeoglu/pptp-vpn-server
+
+ALL RIGHTS RESERVED
+
+================================================================================
+TERMS AND CONDITIONS FOR USE, REPRODUCTION, MODIFICATION AND DISTRIBUTION
+================================================================================
+
+BY USING, COPYING, MODIFYING, OR DISTRIBUTING THIS SOFTWARE, YOU AGREE TO BE
+BOUND BY THE TERMS OF THIS LICENSE. IF YOU DO NOT AGREE TO THESE TERMS, DO NOT
+USE, COPY, MODIFY, OR DISTRIBUTE THE SOFTWARE.
+
+1. DEFINITIONS
+
+   1.1 "Software" means the source code, object code, documentation, and all
+       associated files in this repository.
+   
+   1.2 "You" or "Your" means an individual or legal entity exercising rights
+       under this License.
+   
+   1.3 "Commercial Use" means any use of the Software that:
+       - Is intended for or directed toward commercial advantage or monetary
+         compensation
+       - Is used in the operation of a business or for-profit organization
+       - Is used to provide services to third parties for a fee
+       - Is incorporated into commercial products or services
+       - Is used in Software-as-a-Service (SaaS) offerings
+       - Is used in managed hosting services offered for compensation
+       - Is used in consulting, training, or support services for compensation
+       - Generates revenue directly or indirectly
+       - Is used by any entity with annual revenue exceeding $10,000 USD
+   
+   1.4 "Non-Commercial Use" means use for personal, educational, academic, or
+       research purposes that does not result in Commercial Use as defined above.
+   
+   1.5 "Derivative Work" means any work based upon the Software or upon the
+       Software and other pre-existing works.
+   
+   1.6 "Licensor" means Ercin Dedeoglu, the copyright holder.
+
+2. LICENSE GRANT - NON-COMMERCIAL USE ONLY
+
+   2.1 Subject to the terms and conditions of this License, Licensor hereby
+       grants You a worldwide, royalty-free, non-exclusive, non-transferable,
+       non-sublicensable, revocable license to use, copy, modify, and distribute
+       the Software for Non-Commercial Use only.
+   
+   2.2 This license does NOT grant You any rights to use the Software for
+       Commercial Use without obtaining prior written permission from Licensor.
+
+3. COMMERCIAL USE PROHIBITION AND LICENSING
+
+   3.1 Commercial Use of this Software is STRICTLY PROHIBITED without a separate
+       written commercial license agreement from Licensor.
+   
+   3.2 Any Commercial Use without authorization constitutes copyright infringement
+       and breach of this License.
+   
+   3.3 To obtain a commercial license, You must contact Licensor at:
+       e.dedeoglu@gmail.com
+   
+   3.4 Commercial license terms, including pricing and scope, will be negotiated
+       on a case-by-case basis.
+
+4. MANDATORY ATTRIBUTION REQUIREMENT
+
+   4.1 ALL uses of the Software, whether Non-Commercial or Commercial (with
+       permission), MUST include prominent, clearly visible attribution to
+       Licensor.
+   
+   4.2 Attribution must include ALL of the following:
+       - Author name: "Ercin Dedeoglu"
+       - Repository URL: "https://github.com/ErcinDedeoglu/pptp-vpn-server"
+       - Author's GitHub profile: "https://github.com/ErcinDedeoglu"
+       - This copyright notice
+   
+   4.3 Attribution MUST be displayed in ALL of the following locations:
+       - Source code files (in header comments)
+       - User-facing documentation (README, help files, manuals)
+       - Product or service descriptions
+       - Website footer or credits page (if web-based)
+       - "About" dialog or credits screen (if GUI application)
+       - Marketing materials mentioning the Software
+       - Any derivative works
+   
+   4.4 Attribution must be in a font size no smaller than other credits or legal
+       notices and must not be hidden, obfuscated, or require user action to view.
+   
+   4.5 You may NOT suggest or imply endorsement by Licensor without separate
+       written permission.
+
+5. DISTRIBUTION AND REDISTRIBUTION
+
+   5.1 Redistribution in source or binary form is permitted for Non-Commercial
+       Use only, provided that:
+       - All copyright notices and attributions are preserved
+       - This complete License is included
+       - Recipients are informed of the License terms
+       - No charge is made for the Software itself (reasonable media/transfer
+         costs are acceptable)
+   
+   5.2 You may NOT redistribute the Software as part of any Commercial product
+       or service without written permission.
+
+6. MODIFICATIONS AND DERIVATIVE WORKS
+
+   6.1 You may create Derivative Works for Non-Commercial Use only, provided that:
+       - All Derivative Works are clearly marked as modified versions
+       - Original copyright notices and attributions are preserved
+       - Your modifications are documented
+       - This License applies to all Derivative Works
+       - Derivative Works include all required attributions
+   
+   6.2 Derivative Works may NOT be used for Commercial Use without separate
+       written permission from Licensor.
+   
+   6.3 You may NOT remove, obscure, or alter any copyright notices, attributions,
+       or License information.
+
+7. SUBLICENSING PROHIBITION
+
+   7.1 You may NOT sublicense, sell, rent, lease, or transfer Your rights under
+       this License to any third party.
+   
+   7.2 Any attempt to sublicense is void and will automatically terminate Your
+       rights under this License.
+
+8. INTELLECTUAL PROPERTY RIGHTS
+
+   8.1 Copyright: All copyright rights in the Software remain exclusively with
+       Licensor. This License does not transfer ownership.
+   
+   8.2 Patents: To the extent Licensor has or obtains patent rights covering the
+       Software, no patent license is granted under this License for Commercial
+       Use. Non-Commercial Use is granted a limited patent license solely for
+       Non-Commercial purposes.
+   
+   8.3 Trademarks: This License does not grant permission to use the trade names,
+       trademarks, service marks, or product names of Licensor, except as required
+       for reasonable and customary use in describing the origin of the Software
+       and reproducing attribution requirements.
+
+9. EXPORT COMPLIANCE AND LEGAL USE
+
+   9.1 This Software implements VPN technology, which may be subject to export
+       control laws and regulations. You are responsible for complying with all
+       applicable export control laws of Your jurisdiction.
+   
+   9.2 You agree to use the Software only for lawful purposes and in compliance
+       with all applicable laws and regulations.
+   
+   9.3 You may NOT use the Software in any jurisdiction where such use would be
+       illegal or in violation of applicable laws.
+   
+   9.4 Licensor makes no representation that the Software is appropriate or
+       available for use in all countries or jurisdictions.
+
+10. USER RESPONSIBILITIES AND PRIVACY
+
+    10.1 You are solely responsible for Your use of the Software and any
+         consequences thereof.
+    
+    10.2 If You provide services to others using the Software, You are responsible
+         for:
+         - Complying with all applicable data protection and privacy laws
+         - Providing appropriate privacy notices to users
+         - Securing user data appropriately
+         - Any misuse by Your users
+    
+    10.3 Licensor has no access to, control over, or responsibility for any data
+         processed using the Software.
+
+11. NO WARRANTY
+
+    11.1 THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF
+         ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES
+         OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, NON-
+         INFRINGEMENT, SECURITY, ACCURACY, AND FREEDOM FROM ERRORS OR VIRUSES.
+    
+    11.2 LICENSOR DOES NOT WARRANT THAT:
+         - The Software will meet Your requirements
+         - The Software will be uninterrupted, secure, or error-free
+         - Any errors will be corrected
+         - The Software is free from malicious code
+    
+    11.3 USE OF THE SOFTWARE IS AT YOUR OWN RISK.
+
+12. LIMITATION OF LIABILITY
+
+    12.1 TO THE MAXIMUM EXTENT PERMITTED BY LAW, IN NO EVENT SHALL LICENSOR BE
+         LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY,
+         CONSEQUENTIAL, OR PUNITIVE DAMAGES (INCLUDING BUT NOT LIMITED TO:
+         PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+         PROFITS; BUSINESS INTERRUPTION; SECURITY BREACHES; OR ANY OTHER LOSS)
+         HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT,
+         STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING
+         IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+         POSSIBILITY OF SUCH DAMAGE.
+    
+    12.2 SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OR LIMITATION OF LIABILITY
+         FOR CONSEQUENTIAL OR INCIDENTAL DAMAGES. IN SUCH JURISDICTIONS, LICENSOR'S
+         LIABILITY SHALL BE LIMITED TO THE MAXIMUM EXTENT PERMITTED BY LAW.
+
+13. INDEMNIFICATION
+
+    13.1 You agree to indemnify, defend, and hold harmless Licensor from and
+         against any and all claims, damages, losses, liabilities, costs, and
+         expenses (including reasonable attorneys' fees) arising from:
+         - Your use or misuse of the Software
+         - Your violation of this License
+         - Your violation of any third-party rights
+         - Your violation of any applicable laws or regulations
+         - Any Derivative Works You create
+
+14. TERMINATION
+
+    14.1 This License is effective until terminated.
+    
+    14.2 Your rights under this License will terminate automatically without notice
+         if You fail to comply with any term of this License.
+    
+    14.3 Upon termination, You must:
+         - Immediately cease all use of the Software
+         - Delete or destroy all copies in Your possession or control
+         - Cease distribution of the Software and any Derivative Works
+         - Provide written certification of compliance upon request
+    
+    14.4 Termination does not limit Licensor's rights to pursue remedies for Your
+         breach.
+    
+    14.5 Sections 8, 11, 12, 13, 15, 16, 17, 18, and 19 survive termination.
+
+15. ENFORCEMENT AND REMEDIES
+
+    15.1 Licensor reserves all rights to enforce this License, including but not
+         limited to:
+         - Injunctive relief to prevent ongoing violations
+         - Monetary damages for breach
+         - Recovery of attorney's fees and costs
+         - Any other remedies available at law or in equity
+    
+    15.2 In the event of Your breach, Licensor may seek liquidated damages of not
+         less than $10,000 USD per breach, in addition to any other remedies.
+    
+    15.3 You acknowledge that breach of this License may cause irreparable harm
+         for which monetary damages are insufficient, and that injunctive relief
+         is appropriate.
+
+16. GOVERNING LAW AND JURISDICTION
+
+    16.1 This License shall be governed by and construed in accordance with the
+         laws of the jurisdiction where Licensor resides, without regard to its
+         conflict of law provisions.
+    
+    16.2 Any legal action or proceeding arising under this License shall be brought
+         exclusively in the courts of competent jurisdiction in Licensor's
+         jurisdiction, and You hereby consent to personal jurisdiction and venue
+         therein.
+    
+    16.3 The United Nations Convention on Contracts for the International Sale of
+         Goods does not apply to this License.
+
+17. SEVERABILITY
+
+    17.1 If any provision of this License is held to be unenforceable or invalid,
+         such provision shall be changed and interpreted to accomplish the
+         objectives of such provision to the greatest extent possible under
+         applicable law, and the remaining provisions shall continue in full
+         force and effect.
+
+18. ENTIRE AGREEMENT
+
+    18.1 This License constitutes the entire agreement between You and Licensor
+         concerning the Software and supersedes all prior or contemporaneous
+         agreements, understandings, or representations regarding such subject
+         matter.
+    
+    18.2 No amendment to or modification of this License will be binding unless
+         in writing and signed by Licensor.
+
+19. WAIVER
+
+    19.1 No waiver by Licensor of any breach of this License shall be deemed a
+         waiver of any other or subsequent breach.
+    
+    19.2 Licensor's failure to enforce any provision of this License shall not
+         constitute a waiver of that provision or any other provision.
+
+20. ASSIGNMENT
+
+    20.1 You may not assign or transfer this License or any rights granted
+         hereunder without prior written consent of Licensor.
+    
+    20.2 Any attempted assignment in violation of this section is void.
+    
+    20.3 Licensor may freely assign this License.
+
+21. CONTACT AND NOTICES
+
+    21.1 All notices regarding this License must be sent to:
+         Ercin Dedeoglu
+         Email: e.dedeoglu@gmail.com
+    
+    21.2 For commercial licensing inquiries, contact:
+         Email: e.dedeoglu@gmail.com
+         GitHub: https://github.com/ErcinDedeoglu
+         LinkedIn: https://www.linkedin.com/in/ercindedeoglu
+
+22. ACKNOWLEDGMENT
+
+    22.1 BY USING THE SOFTWARE, YOU ACKNOWLEDGE THAT YOU HAVE READ THIS LICENSE,
+         UNDERSTAND IT, AND AGREE TO BE BOUND BY ITS TERMS AND CONDITIONS.
+
+================================================================================
+END OF LICENSE TERMS
+================================================================================
